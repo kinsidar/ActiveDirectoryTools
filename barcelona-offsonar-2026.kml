@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Barcelona OFF Sónar Route — 19-20 June 2026</name>
+  <description>Saved RA events + venues. Colours: GREEN = go / planned, YELLOW = option/backup, RED = skip or verify. Import into Google My Maps (New map > Import > this file) to get a shareable, tappable map.</description>
+
+  <Style id="go"><IconStyle><color>ff00b400</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/grn-blank.png</href></Icon></IconStyle></Style>
+  <Style id="option"><IconStyle><color>ff00d7ff</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-blank.png</href></Icon></IconStyle></Style>
+  <Style id="skip"><IconStyle><color>ff0000ff</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/red-blank.png</href></Icon></IconStyle></Style>
+
+  <Folder>
+    <name>Friday 19 June</name>
+
+    <Placemark>
+      <name>Solid Grooves @ Parc del Fòrum</name>
+      <styleUrl>#go</styleUrl>
+      <description>FRI 19 · 15:00-23:00 · RESALE (TicketSwap/StubHub). Michael Bibi, PAWSA, Mau P, Dennis Cruz, DJ Tennis. Waterfront cluster — walkable to Seaseaclub. RA: ra.co/events/2409874</description>
+      <Point><coordinates>2.2208,41.4106,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>BOX RED / Magnetic People @ Seaseaclub</name>
+      <styleUrl>#go</styleUrl>
+      <description>FRI 19 · 23:00-06:00 · On sale ~€40. Max Dean, Wheats, Omar+, De La Swing b2b CAAL. Port Fòrum, open-air seafront. RA: ra.co/events/2362526</description>
+      <Point><coordinates>2.2270,41.4080,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Eastenderz: At The Funfair @ Tibidabo</name>
+      <styleUrl>#option</styleUrl>
+      <description>FRI 19 · 16:30-24:00 · On sale, limited cap. East End Dubs, Priku b2b Arapu, Kepler, A For Alpha. UNIQUE pick. NO TAXI RANK at summit — pre-book ride down. RA: ra.co/events/2364517</description>
+      <Point><coordinates>2.1190,41.4220,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Adriatique presents X @ Poble Espanyol</name>
+      <styleUrl>#option</styleUrl>
+      <description>FRI 19 · 17:00-late · On sale. Adriatique, Mind Against, Kevin de Vries, Ben Sterling, Colyn. Montjuïc, open-air 3 stages. RA: ra.co/events/2371076</description>
+      <Point><coordinates>2.1470,41.3686,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>FACE 2 FACE: Serafina All Night Long @ Diverbosc</name>
+      <styleUrl>#option</styleUrl>
+      <description>FRI 19 · 23:30-06:00 · On sale ~€40. Serafina ANL set. OUT OF TOWN (Cerdanyola del Vallès ~15km) — rail dies ~23:00, taxi-only return. RA: ra.co/events/2319952</description>
+      <Point><coordinates>2.1300,41.4900,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>OFFBCN Free Beach Party @ Sunseabar</name>
+      <styleUrl>#option</styleUrl>
+      <description>FRI 19 · times UNCONFIRMED · free? Platja del Fòrum, walkable cluster. Could not confirm discrete 19 Jun listing — verify. RA club: ra.co/clubs/289040</description>
+      <Point><coordinates>2.2210,41.4110,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Gaskin Bass Jamz @ Esferic (VERIFY)</name>
+      <styleUrl>#skip</styleUrl>
+      <description>Likely THU 18 JUN (not 19) at Esferic Bcn, NOT ZT Hotel. Gaskin, L.P. Rhythm. Verify real RA page before counting on it. Esferic: ra.co/clubs/47280</description>
+      <Point><coordinates>2.1610,41.3637,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+
+  <Folder>
+    <name>Saturday 20 June</name>
+
+    <Placemark>
+      <name>Capriati: Metamorfosi @ Parc del Fòrum</name>
+      <styleUrl>#go</styleUrl>
+      <description>SAT 20 · 14:00-23:00 · On sale. Joseph Capriati, Jamie Jones, Max Dean, Sidney Charles. Waterfront — walkable to Seaseaclub. RA: ra.co/events/2353613</description>
+      <Point><coordinates>2.2246,41.4113,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>BCCO x Hot Meal @ Seaseaclub</name>
+      <styleUrl>#go</styleUrl>
+      <description>SAT 20 · 23:00-06:00 · On sale ~€37. Anetha, AEREA (live), Bad Boombox b2b Ollie Lishman, Janis Zielinski b2b Mija. INTERESTING pick. RA: ra.co/events/2324164</description>
+      <Point><coordinates>2.2270,41.4080,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Sidney Charles / Heavy House Society @ INPUT</name>
+      <styleUrl>#go</styleUrl>
+      <description>SAT 20 · 23:00-06:00 · RESALE (TicketSwap). Sidney Charles, Julian Fijma, Hidde van Wee. Inside Poble Espanyol, Montjuïc. Night-swap alt to BCCO. RA: ra.co/events/2342674</description>
+      <Point><coordinates>2.1474,41.3686,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Output pres. ANOTR @ Diverbosc</name>
+      <styleUrl>#option</styleUrl>
+      <description>SAT 20 · 13:00-22:00 · cheap tiers gone, ~€90 left. ANOTR, Young Marco, Dan Ghenacia, D'Julz. OUT OF TOWN (Cerdanyola ~15km). RA: ra.co/events/2344354</description>
+      <Point><coordinates>2.1300,41.4900,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Dimensions Beach Party @ Hola Club Sitges</name>
+      <styleUrl>#option</styleUrl>
+      <description>SAT 20 · times UNCONFIRMED · Gene On Earth b2b sweet6teen, Shanti Celeste b2b Hamish &amp; Toby, Satoshi Tomiie (live). SPECIAL but ~40km south — taxi back €60-80, last R2 train ~22:00-23:30. RA: ra.co/events/2125186</description>
+      <Point><coordinates>1.8614,41.2392,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Capriati Night After @ Castell de Ben Viure</name>
+      <styleUrl>#option</styleUrl>
+      <description>SAT 20 · 22:00-late · On sale, limited 18+. Capriati, Josh Baker, Traumer, Fleur Shore. OUT OF TOWN (Castellbisbal ~25km) — GPS unreliable, search "Castell de Ben Viure". RA: ra.co/events/2358707</description>
+      <Point><coordinates>1.9850,41.4760,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+
+</Document>
+</kml>
