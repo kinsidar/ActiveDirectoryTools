@@ -54,6 +54,13 @@
     </Placemark>
 
     <Placemark>
+      <name>★ Ricardo Villalobos pres. fabric x FRRC @ Castell de Ben Viure</name>
+      <styleUrl>#go</styleUrl>
+      <description>FRI 19 · 18:00-06:00 (12hr) · RESALE (TicketSwap), likely sells out. Villalobos b2b Zip, Helena Hauff b2b Quest, Jane Fitz b2b Francesco Del Garda, Nicolas Lutz, Margaret Dygas, Lumiere. Cult castle party / leftfield. OUT OF TOWN (Castellbisbal ~25km) — taxi out, OR first R4 train back ~05:00 (station ~300m). RA: ra.co/events/2350271</description>
+      <Point><coordinates>1.9760,41.4760,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
       <name>Gaskin Bass Jamz @ Esferic (VERIFY)</name>
       <styleUrl>#skip</styleUrl>
       <description>Likely THU 18 JUN (not 19) at Esferic Bcn, NOT ZT Hotel. Gaskin, L.P. Rhythm. Verify real RA page before counting on it. Esferic: ra.co/clubs/47280</description>
@@ -97,6 +104,20 @@
       <styleUrl>#option</styleUrl>
       <description>SAT 20 · times UNCONFIRMED · Gene On Earth b2b sweet6teen, Shanti Celeste b2b Hamish &amp; Toby, Satoshi Tomiie (live). SPECIAL but ~40km south — taxi back €60-80, last R2 train ~22:00-23:30. RA: ra.co/events/2125186</description>
       <Point><coordinates>1.8614,41.2392,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>★ FUSE London @ OFFSónar (Poble Espanyol)</name>
+      <styleUrl>#go</styleUrl>
+      <description>SAT 20 · 17:00-02:00 · SOLD OUT → RESALE (TicketSwap). Enzo Siragusa, Ben UFO, Shanti Celeste, Saoirse, Fumiya Tanaka, Dyed Soundorom. Premier minimal/deep-tech. Montjuïc, Monasterio + Carpa/Picnic stages. RA: ra.co/events/2327730</description>
+      <Point><coordinates>2.1483,41.3687,0</coordinates></Point>
+    </Placemark>
+
+    <Placemark>
+      <name>Mochakk Calling @ OFFSónar (Poble Espanyol)</name>
+      <styleUrl>#option</styleUrl>
+      <description>SAT 20 · 17:00-02:00 · on sale from €39.90. Mochakk, Bambounou, HoneyLuv, Solarce Brothers. Plaza Mayor stage, Montjuïc. RA: ra.co/events/2371079</description>
+      <Point><coordinates>2.1485,41.3686,0</coordinates></Point>
     </Placemark>
 
     <Placemark>
