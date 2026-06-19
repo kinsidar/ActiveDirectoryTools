@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barcelona OFFSónar / Sónar Weekend — Merged Decision Packet</title>
+  <style>
+    :root{
+      --ink:#171717;--muted:#5a626c;--line:#d8dde3;--paper:#fbfbf8;--panel:#fff;
+      --top:#0f766e;--high:#2563eb;--backup:#a16207;--watch:#b42318;
+      --soft:#eef7f5;--soft2:#f2f5fb;--soft3:#fff6df;--soft4:#fff0ed;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);line-height:1.45}
+    a{color:#155eef;text-underline-offset:3px}
+    .page-header,.page-main,.page-footer{max-width:1120px;margin:0 auto;padding:18px}
+    .page-header{padding-top:28px}
+    h1{font-size:clamp(28px,5vw,46px);line-height:1.05;margin:0 0 10px}
+    h2{font-size:23px;margin:34px 0 12px}
+    h3{font-size:18px;margin:22px 0 8px}
+    p{margin:8px 0}
+    .subhead{color:var(--muted);max-width:780px;font-size:17px}
+    .nav{position:sticky;top:0;z-index:5;background:rgba(251,251,248,.96);border-bottom:1px solid var(--line);padding:10px 18px;overflow-x:auto;white-space:nowrap}
+    .nav-inner{max-width:1120px;margin:0 auto;display:flex;gap:10px}
+    .nav a{display:inline-flex;min-height:36px;align-items:center;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);text-decoration:none;font-size:14px}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:15px}
+    .decision{border-left:5px solid var(--top)}
+    .low{border-left:5px solid var(--backup)}
+    .watch{border-left:5px solid var(--watch)}
+    .tag{display:inline-flex;align-items:center;min-height:24px;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:650;margin:2px 4px 2px 0}
+    .tag.top{background:var(--soft);color:var(--top)}
+    .tag.high{background:var(--soft2);color:var(--high)}
+    .tag.backup{background:var(--soft3);color:var(--backup)}
+    .tag.watch{background:var(--soft4);color:var(--watch)}
+    .tag.neutral{background:#f2f3f5;color:#364152}
+    .tag.new{background:#ecfdf5;color:#047857;border:1px solid #6ee7b7}
+    .schedule{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+    .schedule th,.schedule td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top;text-align:left}
+    .schedule th{background:#f5f7fa;font-size:13px;color:#364152}
+    .time{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:650}
+    .map-wrap{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+    svg{width:100%;height:auto;display:block}
+    .map-note{padding:10px 12px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+    .events{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+    .event h3{margin-top:0;font-size:16px}
+    .meta{color:var(--muted);font-size:14px}
+    .links{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+    .links a{display:inline-flex;align-items:center;min-height:34px;padding:0 10px;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink);background:#fff;font-size:13px}
+    details{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:10px 0}
+    summary{cursor:pointer;font-weight:750}
+    .sources li{margin:5px 0}
+    .small{font-size:13px;color:var(--muted)}
+    .callout{background:#f0fdfa;border:1px solid #99f6e4;border-radius:8px;padding:12px 14px;margin:12px 0}
+    @media (max-width:820px){
+      .page-header,.page-main,.page-footer{padding:14px}
+      .grid,.events{grid-template-columns:1fr}
+      .schedule{font-size:14px}
+      .schedule th,.schedule td{padding:8px}
+      .wide-table{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
+      .wide-table .schedule{min-width:740px;border:0;border-radius:0}
+    }
+  </style>
+</head>
+<body>
+  <div class="nav" role="navigation" aria-label="Sections">
+    <div class="nav-inner">
+      <a href="#recommendation">Recommendation</a>
+      <a href="#map">Map</a>
+      <a href="#routes">Routes</a>
+      <a href="#events">Events</a>
+      <a href="#resale">Resale</a>
+      <a href="#travel">Travel</a>
+      <a href="#sources">Sources</a>
+    </div>
+  </div>
+
+  <div class="page-header">
+    <h1>Barcelona OFFSónar / Sónar weekend — merged plan</h1>
+    <p class="subhead">Fri 19 &amp; Sat 20 June 2026. Nights anchored on Sónar (Fira Gran Via, 17:00–07:00), with the best OFF parties bolted on. Includes resale routes for sold-out picks and a real importable map.</p>
+    <p class="small">Merged from two drafts. Conflicts were fact-checked: <strong>Gaskin Bass Jamz is at Esferic on Thu 18 Jun</strong> (not ZT Hotel/Fri 19), and <strong>Dimensions = RA 2125186</strong>. RA blocks scraping, so verify tickets/times on the day.</p>
+  </div>
+
+  <div class="page-main">
+    <div id="recommendation">
+      <h2>Recommendation</h2>
+      <div class="grid">
+        <div class="card decision">
+          <h3>Friday, June 19</h3>
+          <p><strong>Eastenderz</strong> @ Tibidabo <span class="time">16:30–21:00</span> → taxi → <strong>Sónar</strong> @ Fira <span class="time">22:00–03:00</span> (Skepta, Charlotte de Witte, Nia Archives) → <strong>BOX RED + Magnetic People</strong> @ Seaseaclub <span class="time">03:30–05:30</span>.</p>
+          <p><span class="tag top">best pick</span><span class="tag high">late add-on</span></p>
+        </div>
+        <div class="card decision">
+          <h3>Saturday, June 20</h3>
+          <p><strong>Dimensions</strong> @ Hola Club Sitges <span class="time">13:00–19:00</span> → reset → <strong>Sónar</strong> @ Fira <span class="time">22:00–03:30</span> (The Prodigy, Two Shell, Joy Orbison) → optional <strong>BCCO x Hot Meal</strong> <span class="time">04:00–06:00</span>.</p>
+          <p><span class="tag top">best pick</span><span class="tag high">optional late</span></p>
+        </div>
+        <div class="card decision">
+          <h3>Leftfield alternatives (your taste)</h3>
+          <p>Fri: skip Sónar and commit to <strong>Ricardo Villalobos / fabric x FRRC</strong> @ the castle <span class="time">18:00–06:00</span>. Sat: <strong>FUSE London</strong> @ Poble Espanyol <span class="time">17:00–02:00</span> (Ben UFO, Shanti Celeste) instead of Sónar daytime, then BCCO.</p>
+          <p><span class="tag new">NEW</span><span class="tag top">less obvious</span></p>
+        </div>
+        <div class="card low">
+          <h3>Easier version</h3>
+          <p>Fri: <strong>Adriatique</strong> @ Poble Espanyol → Sónar (same Montjuïc/Fira cluster). Sat: Sónar-focused, BCCO late if energy holds. Skips Sitges, Tibidabo and the outliers.</p>
+          <p><span class="tag backup">low friction</span></p>
+        </div>
+      </div>
+      <div class="callout">
+        <strong>Resale watch:</strong> Solid Grooves, Sidney Charles @ INPUT, FUSE London and Villalobos are sold out or selling out — all gettable via TicketSwap (price-capped). Set alerts now. See the <a href="#resale">Resale</a> section. Don't build the route around them, but they're realistic.
+      </div>
+    </div>
+
+    <div id="map">
+      <h2>Map</h2>
+      <div class="map-wrap">
+        <svg viewBox="0 0 1000 620" role="img" aria-label="Schematic clusters of Barcelona venues">
+          <rect x="0" y="0" width="1000" height="620" fill="#f7fafc"></rect>
+          <!-- sea -->
+          <path d="M1000 300 C940 360 900 470 940 620 L1000 620 Z" fill="#dff4fb"></path>
+          <text x="958" y="430" fill="#7aa7b5" font-size="13" transform="rotate(90 958 430)">Mediterranean</text>
+          <!-- routes -->
+          <path d="M300 120 L470 360 L860 250" fill="none" stroke="#0f766e" stroke-width="4" stroke-dasharray="8 8" opacity=".75"></path>
+          <path d="M120 540 L470 360 L860 250" fill="none" stroke="#2563eb" stroke-width="4" stroke-dasharray="8 8" opacity=".75"></path>
+          <!-- NE waterfront / Forum cluster -->
+          <g><circle cx="860" cy="250" r="13" fill="#2563eb" stroke="#fff" stroke-width="4"></circle>
+             <text x="878" y="245" font-size="17" font-weight="700">Fòrum waterfront</text>
+             <text x="878" y="267" font-size="13" fill="#5a626c">Solid Grooves · BOX RED · BCCO · Seaseaclub · Sunseabar</text></g>
+          <!-- Montjuic / Fira cluster -->
+          <g><circle cx="470" cy="360" r="14" fill="#111827" stroke="#fff" stroke-width="4"></circle>
+             <text x="490" y="355" font-size="17" font-weight="700">Montjuïc / Fira</text>
+             <text x="490" y="377" font-size="13" fill="#5a626c">SÓNAR (Fira Gran Via) · Poble Espanyol = INPUT · FUSE · Mochakk · Adriatique · Esferic</text></g>
+          <!-- Tibidabo -->
+          <g><circle cx="300" cy="120" r="12" fill="#0f766e" stroke="#fff" stroke-width="4"></circle>
+             <text x="318" y="125" font-size="16" font-weight="700">Tibidabo</text>
+             <text x="318" y="146" font-size="13" fill="#5a626c">Eastenderz (no taxi rank — pre-book)</text></g>
+          <!-- Cerdanyola -->
+          <g><circle cx="250" cy="60" r="11" fill="#64748b" stroke="#fff" stroke-width="4"></circle>
+             <text x="268" y="65" font-size="14" font-weight="700">Cerdanyola</text>
+             <text x="268" y="84" font-size="12" fill="#5a626c">Diverbosc: FACE 2 FACE · ANOTR (~15 km)</text></g>
+          <!-- Castellbisbal -->
+          <g><circle cx="80" cy="240" r="11" fill="#64748b" stroke="#fff" stroke-width="4"></circle>
+             <text x="98" y="245" font-size="14" font-weight="700">Castellbisbal</text>
+             <text x="98" y="264" font-size="12" fill="#5a626c">Castell de Ben Viure: Villalobos · Night After (~25 km)</text></g>
+          <!-- Sitges -->
+          <g><circle cx="120" cy="540" r="12" fill="#0f766e" stroke="#fff" stroke-width="4"></circle>
+             <text x="138" y="545" font-size="16" font-weight="700">Sitges</text>
+             <text x="138" y="566" font-size="13" fill="#5a626c">Hola Club: Dimensions (~40 km SW)</text></g>
+          <text x="20" y="34" fill="#475467" font-size="16" font-weight="700">Schematic clusters — Friday route green, Saturday route blue</text>
+        </svg>
+        <div class="map-note">Schematic, not to scale. For a real tappable map, import the <strong>barcelona-offsonar-2026.kml</strong> file into Google My Maps (mymaps.google.com → Create new map → Import).</div>
+      </div>
+    </div>
+
+    <div id="routes">
+      <h2>Route options</h2>
+
+      <details open>
+        <summary>Friday — Option A: Best music / least regret</summary>
+        <table class="schedule">
+          <thead><tr><th>Time</th><th>Plan</th><th>Note</th></tr></thead>
+          <tbody>
+            <tr><td class="time">16:30–21:00</td><td>Eastenderz @ Tibidabo</td><td>Most interesting Friday OFF pick. East End Dubs, Priku b2b Arapu. <strong>Pre-book the taxi down</strong> — no rank at the summit.</td></tr>
+            <tr><td class="time">21:00–22:00</td><td>Taxi to Sónar / Fira Gran Via</td><td>Budget 35–50 min incl. exit/wait.</td></tr>
+            <tr><td class="time">22:00–03:00</td><td>Sónar by Night: Skepta (22:00), Nia Archives, Charlotte de Witte AV (00:55–02:25), Kelis, Sammy Virji</td><td>Runs to 07:00 — leave when you've got your sets.</td></tr>
+            <tr><td class="time">03:30–05:30</td><td>BOX RED + Magnetic People @ Seaseaclub</td><td>Best late Friday add-on. Skip if Sónar still has you.</td></tr>
+          </tbody>
+        </table>
+      </details>
+
+      <details>
+        <summary>Friday — Option B: Castle / leftfield (single destination)</summary>
+        <p>Optional daytime in the city, then commit the night to <strong>Ricardo Villalobos pres. fabric x FRRC</strong> @ Castell de Ben Viure, <span class="time">18:00–06:00</span> — Villalobos b2b Zip, Helena Hauff b2b Quest, Jane Fitz, Nicolas Lutz, Margaret Dygas. Taxi out (~€30, 25–35 min); ride to dawn and take the <strong>first Rodalies R4 train ~05:00</strong> back (station ~300 m). This replaces Sónar for the night.</p>
+      </details>
+
+      <details>
+        <summary>Friday — Option C: Low friction (Montjuïc cluster)</summary>
+        <p><strong>Adriatique presents X</strong> @ Poble Espanyol <span class="time">19:00–21:30</span> → short hop to <strong>Sónar</strong> @ Fira (same area) <span class="time">22:00–late</span>. Optional BOX RED only if the waterfront transfer still feels worth it.</p>
+      </details>
+
+      <details open>
+        <summary>Saturday — Option A: Best music / least regret</summary>
+        <table class="schedule">
+          <thead><tr><th>Time</th><th>Plan</th><th>Note</th></tr></thead>
+          <tbody>
+            <tr><td class="time">13:00–19:00</td><td>Dimensions @ Hola Club Sitges</td><td>Gene On Earth b2b dj sweet6teen, Shanti Celeste b2b Hamish &amp; Toby, Satoshi Tomiie (live), Ethel, VSAN. Use the organized bus if available; else train to Sitges + short taxi.</td></tr>
+            <tr><td class="time">19:00–21:45</td><td>Return to Barcelona / food reset</td><td>This buffer keeps the night sane. Last R2 from Sitges ~22:00–23:30, or taxi (~€60–80).</td></tr>
+            <tr><td class="time">22:00–03:30</td><td>Sónar by Night: The Prodigy, Two Shell (live), Joy Orbison, Amelie Lens AURA, Dom Dolla, Modeselektor, Gerd Janson b2b Dettmann</td><td>Strong enough to end the night here if tired.</td></tr>
+            <tr><td class="time">04:00–06:00</td><td>BCCO x Hot Meal @ Seaseaclub</td><td>Optional. Only for fast/ravey OFF energy (Anetha, AEREA live).</td></tr>
+          </tbody>
+        </table>
+      </details>
+
+      <details>
+        <summary>Saturday — Option B: Deep/minimal (FUSE) instead of Sónar day</summary>
+        <p><strong>FUSE London</strong> @ OFFSónar, Poble Espanyol <span class="time">17:00–02:00</span> — Enzo Siragusa, Ben UFO, Shanti Celeste, Saoirse, Fumiya Tanaka. SOLD OUT → TicketSwap. This overlaps Sónar's evening, so it's an either/or: pick FUSE if deep/minimal is your lane. Hard close at 02:00, then late entry to <strong>BCCO</strong> @ Seaseaclub. (Mochakk Calling, same site/hours, is the on-sale alternative.)</p>
+      </details>
+
+      <details>
+        <summary>Saturday — Option C: Low friction</summary>
+        <p>Sónar first. One OFF add-on if wanted: <strong>BCCO</strong> late, or daytime pregame at <strong>Metamorfosi</strong> @ Parc del Fòrum (Capriati, Jamie Jones). Night swap: <strong>Sidney Charles @ INPUT</strong> (resale) instead of BCCO — INPUT is next to Poble Espanyol/Fira.</p>
+      </details>
+    </div>
+
+    <div id="events">
+      <h2>Event cards</h2>
+      <div class="events">
+        <div class="card event"><h3>Eastenderz: At The Funfair</h3><p class="meta">Fri 16:30–00:00 · Tibidabo</p><p><span class="tag top">top Friday</span> East End Dubs, Priku b2b Arapu, Kepler, A For Alpha.</p><div class="links"><a href="https://ra.co/events/2364517">RA</a><a href="https://www.google.com/maps/search/?api=1&amp;query=41.4220,2.1190">Map</a></div></div>
+
+        <div class="card event"><h3>BOX RED + Magnetic People</h3><p class="meta">Fri 23:00–06:00 · Seaseaclub</p><p><span class="tag high">late Friday</span> Max Dean, Wheats, Omar+, De La Swing b2b CAAL.</p><div class="links"><a href="https://ra.co/events/2362526">RA</a><a href="https://www.google.com/maps/search/?api=1&amp;query=41.408,2.227">Map</a></div></div>
+
+        <div class="card event"><h3>Ricardo Villalobos / fabric x FRRC</h3><p class="meta">Fri 18:00–06:00 · Castell de Ben Viure</p><p><span class="tag new">NEW</span><span class="tag top">leftfield</span> Villalobos b2b Zip, Helena Hauff b2b Quest, Jane Fitz, Nicolas Lutz, Margaret Dygas. Resale via TicketSwap.</p><div class="links"><a href="https://ra.co/events/2350271">RA</a><a href="https://www.google.com/maps/search/?api=1&amp;query=41.4760,1.9760">Map</a></div></div>
+
+        <div class="card event"><h3>Dimensions Beach Party</h3><p class="meta">Sat 13:00–23:00 · Hola Club Sitges</p><p><span class="tag top">top Saturday</span> Gene On Earth b2b dj sweet6teen, Shanti Celeste b2b Hamish &amp; Toby, Satoshi Tomiie live, Ethel, VSAN.</p><div class="links"><a href="https://ra.co/events/2125186">RA</a><a href="https://www.google.com/maps/search/?api=1&amp;query=41.2392,1.8614">Map</a></div></div>
+
+        <div class="card event"><h3>FUSE London</h3><p class="meta">Sat 17:00–02:00 · Poble Espanyol</p><p><span class="tag new">NEW</span><span class="tag high">deep/minimal</span> Enzo Siragusa, Ben UFO, Shanti Celeste, Saoirse, Fumiya Tanaka. SOLD OUT → resale.</p><div class="links"><a href="https://ra.co/events/2327730">RA</a><a href="https://www.google.com/maps/search/?api=1&amp;query=41.3687,2.1483">Map</a></div></div>
+
+        <div class="card event"><h3>BCCO x Hot Meal</h3><p class="meta">Sat 23:00–06:00 · Seaseaclub</p><p><span class="tag high">late Saturday</span> Anetha, Bad Boombox b2b Ollie Lishman, Janis Zielinski b2b Mija, AEREA live, Grace Dahl.</p><div class="links"><a href="https://ra.co/events/2324164">RA</a><a href="https://www.google.com/maps/search/?api=1&amp;query=41.408,2.227">Map</a></div></div>
+
+        <div class="card event"><h3>Mochakk Calling</h3><p class="meta">Sat 17:00–02:00 · Poble Espanyol</p><p><span class="tag new">NEW</span><span class="tag neutral">on sale fr €39.90</span> Mochakk, Bambounou, HoneyLuv, Solarce Brothers.</p><div class="links"><a href="https://ra.co/events/2371079">RA</a><a href="https://www.google.com/maps/search/?api=1&amp;query=41.3686,2.1485">Map</a></div></div>
+
+        <div class="card event"><h3>Adriatique presents X</h3><p class="meta">Fri 17:00–02:00 · Poble Espanyol</p><p><span class="tag backup">easy backup</span> Adriatique, Mind Against, Kevin de Vries, Ben Sterling, Colyn.</p><div class="links"><a href="https://ra.co/events/2371076">RA</a><a href="https://www.google.com/maps/search/?api=1&amp;query=41.3686,2.1470">Map</a></div></div>
+
+        <div class="card event"><h3>Metamorfosi (Capriati)</h3><p class="meta">Sat 14:00–23:00 · Parc del Fòrum</p><p><span class="tag backup">city backup</span> Joseph Capriati, Jamie Jones, Max Dean, Sidney Charles.</p><div class="links"><a href="https://ra.co/events/2353613">RA</a><a href="https://www.google.com/maps/search/?api=1&amp;query=41.4113,2.2246">Map</a></div></div>
+
+        <div class="card event"><h3>Sidney Charles — Heavy House Society</h3><p class="meta">Sat 23:00–06:00 · INPUT</p><p><span class="tag watch">sold out / resale</span> Sidney Charles, Julian Fijma, Hidde van Wee. Next to Fira/Poble Espanyol.</p><div class="links"><a href="https://ra.co/events/2342674">RA</a><a href="https://www.google.com/maps/search/?api=1&amp;query=41.3686,2.1474">Map</a></div></div>
+
+        <div class="card event"><h3>Solid Grooves</h3><p class="meta">Fri 15:00–23:00 · Parc del Fòrum</p><p><span class="tag watch">sold out / resale</span> Michael Bibi, PAWSA, Mau P, Dennis Cruz, DJ Tennis. Mainstream big-room.</p><div class="links"><a href="https://ra.co/events/2409874">RA</a><a href="https://www.google.com/maps/search/?api=1&amp;query=41.4106,2.2208">Map</a></div></div>
+
+        <div class="card event"><h3>FACE 2 FACE: Serafina ANL</h3><p class="meta">Fri 23:30–06:00 · Diverbosc</p><p><span class="tag neutral">outlier</span> Serafina all-night-long. Far late-night jump (Cerdanyola ~15 km).</p><div class="links"><a href="https://ra.co/events/2319952">RA</a><a href="https://www.google.com/maps/search/?api=1&amp;query=41.490,2.130">Map</a></div></div>
+
+        <div class="card event"><h3>Output pres. ANOTR</h3><p class="meta">Sat 13:00–22:00 · Diverbosc</p><p><span class="tag neutral">outlier</span> ANOTR, Young Marco, Dan Ghenacia, D'Julz. Cheap tiers gone (~€90 left).</p><div class="links"><a href="https://ra.co/events/2344354">RA</a><a href="https://www.google.com/maps/search/?api=1&amp;query=41.490,2.130">Map</a></div></div>
+
+        <div class="card event"><h3>Capriati Night After</h3><p class="meta">Sat 22:00–06:00 · Castell de Ben Viure</p><p><span class="tag neutral">whole-night only</span> Capriati b2b Josh Baker, Traumer, Fleur Shore. Same castle as Villalobos (Fri).</p><div class="links"><a href="https://ra.co/events/2358707">RA</a><a href="https://www.google.com/maps/search/?api=1&amp;query=41.476,1.985">Map</a></div></div>
+
+        <div class="card event"><h3>OFFBCN Free Beach Party</h3><p class="meta">Fri 15:00–02:00 · Sunseabar</p><p><span class="tag neutral">warm-up</span> Free waterfront option (Picnic x Checkpoint). Useful only if it fits before the night.</p><div class="links"><a href="https://ra.co/events/2412064">RA</a><a href="https://www.google.com/maps/search/?api=1&amp;query=41.411,2.221">Map</a></div></div>
+
+        <div class="card event"><h3>Gaskin — Bass Jamz <span class="small">(corrected)</span></h3><p class="meta">THU 18 Jun · Esferic Bcn (Montjuïc)</p><p><span class="tag watch">verify</span> NOT ZT Hotel / Fri 19. Gaskin, L.P. Rhythm. Only relevant if you arrive Thursday.</p><div class="links"><a href="https://ra.co/clubs/47280">RA venue</a><a href="https://www.google.com/maps/search/?api=1&amp;query=41.364,2.161">Map</a></div></div>
+      </div>
+    </div>
+
+    <div id="resale">
+      <h2>Resale — sold-out picks ARE gettable</h2>
+      <p>TicketSwap is the safe, price-capped (≈ face +20%), ID-verified standard in Spain. On each RA page, also toggle <strong>"notify me when a resale ticket is posted"</strong> (face value, cheapest legit route). Skip the guestlist idea — free GL is a weeknight/commercial-club thing, not for sold-out OFF headliners.</p>
+      <div class="wide-table">
+        <table class="schedule">
+          <thead><tr><th>Event</th><th>Day</th><th>Best route</th><th>Backup</th><th>~Price</th></tr></thead>
+          <tbody>
+            <tr><td>Solid Grooves</td><td>Fri</td><td><a href="https://www.ticketswap.com/event/solid-grooves/a6a27af9-5dfd-4898-b50d-412793dd679b">TicketSwap</a></td><td><a href="https://www.stubhub.com/solid-grooves-barcelona-tickets-6-19-2026/event/160436115/">StubHub</a> (uncapped)</td><td>€50–60 (face €49.90)</td></tr>
+            <tr><td>Villalobos / fabric x FRRC</td><td>Fri</td><td>TicketSwap (search "Villalobos fabric x FRRC")</td><td>RA resale toggle</td><td>not listed</td></tr>
+            <tr><td>FUSE London</td><td>Sat</td><td>TicketSwap (search "FUSE OFFSónar")</td><td>RA resale toggle</td><td>not listed</td></tr>
+            <tr><td>Sidney Charles @ INPUT</td><td>Sat</td><td><a href="https://www.ticketswap.com/event/sidney-charles-pres-heavy-house-society-off-bcn/45e44487-c8e9-4b3f-b1c7-0fde730cea7b">TicketSwap</a></td><td>RA resale toggle</td><td>€50–60 (face €50)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="travel">
+      <h2>Travel estimates</h2>
+      <div class="wide-table">
+        <table class="schedule">
+          <thead><tr><th>Leg</th><th>Taxi</th><th>Transit</th><th>Note</th></tr></thead>
+          <tbody>
+            <tr><td>Fira Gran Via ↔ Poble Espanyol / INPUT</td><td>10–20 min</td><td>25–40 min</td><td>Easy cluster — same Montjuïc area.</td></tr>
+            <tr><td>Fira Gran Via ↔ Parc del Fòrum / Seaseaclub</td><td>30–45 min</td><td>50–70 min</td><td>Doable, not frictionless. Sat metro 24h.</td></tr>
+            <tr><td>Tibidabo → Fira / Sónar</td><td>35–50 min</td><td>70+ min</td><td>Taxi. No rank at summit — pre-book.</td></tr>
+            <tr><td>Poble Espanyol → Seaseaclub</td><td>30–45 min</td><td>55–75 min</td><td>Late-night taxi recommended.</td></tr>
+            <tr><td>Barcelona → Hola Club Sitges</td><td>45–70 min (~€60–80 night)</td><td>R2 train + short taxi</td><td>Prefer event bus. Last R2 from Sitges ~22:00–23:30.</td></tr>
+            <tr><td>Barcelona → Diverbosc (Cerdanyola)</td><td>35–60 min</td><td>60–90+ min</td><td>Outlier. Rail dies ~23:00.</td></tr>
+            <tr><td>Barcelona → Castell de Ben Viure</td><td>40–60 min</td><td>R4 ~35–45 min (no late service)</td><td>Villalobos runs to 06:00 → first R4 ~05:00 back (station 300 m).</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Friday metro closes ~02:00; Saturday TMB metro runs 24h (FGC/funicular &amp; out-of-town rail do NOT). Estimates are planning buffers, not live routing.</p>
+    </div>
+
+    <div id="sources">
+      <h2>Sources</h2>
+      <ul class="sources">
+        <li>RA event pages: <a href="https://ra.co/events/2409874">Solid Grooves</a>, <a href="https://ra.co/events/2319952">FACE 2 FACE</a>, <a href="https://ra.co/events/2362526">BOX RED</a>, <a href="https://ra.co/events/2412064">Free Beach</a>, <a href="https://ra.co/events/2371076">Adriatique</a>, <a href="https://ra.co/events/2350271">Villalobos/fabric</a>, <a href="https://ra.co/events/2364517">Eastenderz</a>, <a href="https://ra.co/events/2344354">ANOTR</a>, <a href="https://ra.co/events/2358707">Night After</a>, <a href="https://ra.co/events/2353613">Metamorfosi</a>, <a href="https://ra.co/events/2342674">Sidney Charles</a>, <a href="https://ra.co/events/2324164">BCCO</a>, <a href="https://ra.co/events/2327730">FUSE</a>, <a href="https://ra.co/events/2371079">Mochakk</a>, <a href="https://ra.co/events/2125186">Dimensions</a>.</li>
+        <li>Sónar 2026 (Fira Gran Via, 17:00–07:00 Fri/Sat; lineup): <a href="https://ra.co/events/2309886">RA</a>, plus catalannews.com / beatportal.com / sonar.es. Set-time context: <a href="https://los40.com/2026/06/17/sonar-2026-horario-quien-actua-cada-dia-y-mapa-del-recinto-en-barcelona/">LOS40 schedule</a>.</li>
+        <li>Resale: TicketSwap (links above), StubHub; RA resale docs support.ra.co/article/93-resale.</li>
+        <li>Gaskin correction: RA OFF Week guide + OFFWEEK Festival official posts (Esferic, Thu 18 Jun). Venue coordinates: RA pages + OpenStreetMap.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <p class="small">Built as a decision aid from two merged drafts, fact-checked where they conflicted. Re-check tickets, entry conditions and transport on the day before committing.</p>
+  </div>
+</body>
+</html>
